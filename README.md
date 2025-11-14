@@ -1,53 +1,30 @@
 # IN Visuals – Photography E-Commerce Portfolio
 
-IN Visuals is a collaborative photography platform created by Isaac and Nathan. The website showcases high-quality images through optimized galleries and includes e-commerce functionality for selling prints, digital downloads, and photography services. The project is built with a modern full-stack architecture focusing on performance, scalability, and a smooth user experience.
+IN Visuals is a collaborative photography platform created by Isaac and Nathan. It showcases high-quality images in optimized galleries and includes a complete e-commerce flow for selling prints, digital downloads, and photography services. The project is built with a modern stack focused on speed, visual quality, and an intuitive user experience.
 
-## Features
-- Responsive portfolio with clean, dynamic galleries
-- Image optimization and fast CDN delivery
-- E-commerce support for prints and digital downloads
-- Secure payments using Stripe
-- Admin dashboard for managing photos, products, and orders
-- Optional headless CMS integration
-- SEO-friendly pages for improved visibility
+## Overview
+This website combines a photography portfolio with a lightweight online store. Visitors can browse categories, view images in high resolution, and purchase prints or digital files through secure checkout. An admin interface is planned for managing photos, pricing, and orders.
 
 ## Tech Stack
+- **Frontend**: Next.js, React, Tailwind CSS  
+- **Backend**: Node.js with Express  
+- **Database**: MongoDB or PostgreSQL  
+- **Payments**: Stripe API  
+- **Image Hosting**: Cloudinary  
+- **CMS (Optional)**: Strapi or Sanity  
 
-### Frontend
-- Next.js  
-- React  
-- Tailwind CSS  
-- Next.js Image Optimization  
-
-### Backend
-- Node.js  
-- Express  
-- REST API for photos, products, and orders  
-
-### Database
-- MongoDB or PostgreSQL  
-
-### Payments
-- Stripe API  
-
-### Image Storage & Optimization
-- Cloudinary  
-
-### CMS (Optional)
-- Strapi or Sanity  
-
-## Planned Modules
-- Gallery module for photo display and categories  
-- Product module for print and digital download listings  
-- User module for accounts and purchase history  
-- Admin module for uploading images, setting prices, and managing content  
-- Checkout module with integrated Stripe payment flow  
+## Core Features
+- Modern, responsive gallery layout  
+- Optimized image delivery through CDN  
+- Secure Stripe checkout for prints and digital downloads  
+- Product and photo management tools  
+- SEO-friendly pages for portfolio visibility  
 
 ## Project Goals
-- Build a modern portfolio representing collaborative photography work  
-- Offer a complete e-commerce flow for visual content  
-- Ensure performance, accessibility, and a mobile-first design  
-- Maintain a scalable backend with room for future expansion  
+- Create a clean and modern photography presence  
+- Provide a simple and secure way to sell visual content  
+- Keep the system scalable for future features  
+- Maintain fast performance across all devices  
 
 ## Contributors
 - Isaac  
